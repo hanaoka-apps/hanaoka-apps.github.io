@@ -8,11 +8,11 @@
 <script>
 /* MOVE_BEGIN */
 // 古い住所（https://hanaoka-apps.github.io/hanaoka-ops/〇〇）を、新しい住所の同じ画面へ移す。
-// ? と # もそのまま付ける。/test-move/ は前もって試すための住所（中身は同じ動き）。
+// ? と # もそのまま付ける。
 function newUrl(loc) {
   var NEW = 'https://apps.hanaoka-corp.co.jp/';
   var p = loc.pathname, rest = '';
-  var bases = ['/hanaoka-ops/', '/test-move/'];
+  var bases = ['/hanaoka-ops/'];
   for (var i = 0; i < bases.length; i++) {
     var b = bases[i];
     if (p === b.slice(0, -1)) { rest = ''; break; }

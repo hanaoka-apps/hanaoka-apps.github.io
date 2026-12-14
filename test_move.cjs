@@ -13,7 +13,6 @@ assert.strictEqual(go(O + '/hanaoka-ops/wf_app.html?req=SETTLE-1#x'), N + 'wf_ap
 assert.strictEqual(go(O + '/hanaoka-ops/fujin/FUJIN.html#tab=stock'), N + 'fujin/FUJIN.html#tab=stock');
 assert.strictEqual(go(O + '/hanaoka-ops/'), N);
 assert.strictEqual(go(O + '/hanaoka-ops'), N);
-assert.strictEqual(go(O + '/test-move/case_management.html?id=1'), N + 'case_management.html?id=1');
-assert.strictEqual(go(O + '/test-move'), N);
 assert.strictEqual(go(O + '/something-else.html'), N, 'ほかの住所は新しいサイトの一番上へ');
+assert.strictEqual(go(O + '/test-move/case_management.html'), N, '試しの住所は消した（一番上へ）');
 console.log('ok move');
