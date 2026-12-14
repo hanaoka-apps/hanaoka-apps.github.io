@@ -12,7 +12,6 @@ hanaoka-ops を非公開にすると、その GitHub Pages は止まります。
 | `404.html` | 無いページを開いたとき（＝古い住所の画面すべて）に、新しい住所の**同じ画面**へ移す。`?` と `#` も付ける |
 | `index.html` | 一番上を開いたら、新しい HANAOKA HUB へ |
 | `hanaoka-ops/hikkoshi.html` | 設定の引っ越しページの写し。住所が同じ hanaoka-apps.github.io なので、ブラウザーに残った古い設定を、非公開のあとも新しい住所へ運べる |
-| `test-move/` | 前もって試すための住所（`/test-move/〇〇.html` → 新しい住所の `〇〇.html`）。非公開のあとで消してよい |
 | `test_move.cjs` | 転送の計算の確かめ（`node test_move.cjs`） |
 
 ## 決まり
